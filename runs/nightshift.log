@@ -1,0 +1,117 @@
+2026-12-22T12:59:34.145Z provider_ready name=ollama model=qwen2.5:0.5b local=true
+2026-12-22T12:59:34.160Z crew_start pid=29961 resumed=false completed_passes=0 pass_interval_ms=1200000 total_ms=21900000
+2026-12-22T12:59:34.161Z pass_start pass=1 packages=typescript,eslint,prettier
+2026-12-22T12:59:37.238Z evidence pass=1 typescript@7.1.2 eslint@10.17.0 prettier@3.10.3
+2026-12-22T13:00:16.221Z inspector_done pass=1 provider=ollama chars=609
+2026-12-22T13:00:37.898Z reviewer_done pass=1 provider=ollama chars=344 verdict=_APPROVED  Reasoning: The inspector note
+2026-12-22T13:00:37.899Z checkpoint_saved pass=1 next_pass=2
+2026-12-22T13:00:37.899Z sleeping ms=1200000 until_next_pass
+2026-12-22T13:04:36.456Z provider_ready name=ollama model=qwen2.5:0.5b local=true
+2026-12-22T13:04:36.467Z crew_start pid=2366 resumed=true completed_passes=1 pass_interval_ms=1200000 total_ms=21900000
+2026-12-22T13:04:36.468Z pass_start pass=2 packages=vitest,tsx,zod
+2026-12-22T13:04:39.210Z evidence pass=2 vitest@5.1.2 tsx@4.23.16 zod@4.6.7
+2026-12-22T13:05:45.368Z inspector_done pass=2 provider=ollama chars=632
+2026-12-22T13:06:31.758Z reviewer_done pass=2 provider=ollama chars=503 verdict=_APPROVED  The raw evidence provided is 
+2026-12-22T13:06:31.762Z checkpoint_saved pass=2 next_pass=3
+2026-12-22T13:06:31.762Z sleeping ms=1200000 until_next_pass
+2026-12-22T13:26:32.084Z pass_start pass=3 packages=commander,chalk,debug
+2026-12-22T13:26:35.360Z evidence pass=3 commander@15.1.0 chalk@6.0.1 debug@4.4.3
+2026-12-22T13:28:21.451Z inspector_done pass=3 provider=ollama chars=502
+2026-12-22T13:28:39.853Z reviewer_done pass=3 provider=ollama chars=432 verdict=_APPROVED  Reasoning: 1. The raw evidenc
+2026-12-22T13:28:39.866Z checkpoint_saved pass=3 next_pass=4
+2026-12-22T13:28:39.866Z sleeping ms=1200000 until_next_pass
+2026-12-22T13:48:40.066Z pass_start pass=4 packages=semver,glob,minimatch
+2026-12-22T13:48:42.234Z evidence pass=4 semver@7.8.6 glob@15.0.9 minimatch@11.0.21
+2026-12-22T13:50:06.654Z inspector_done pass=4 provider=ollama chars=363
+2026-12-22T13:50:18.073Z reviewer_done pass=4 provider=ollama chars=9 verdict=_APPROVED
+2026-12-22T13:50:18.097Z checkpoint_saved pass=4 next_pass=5
+2026-12-22T13:50:18.097Z sleeping ms=1200000 until_next_pass
+2026-12-22T14:10:18.469Z pass_start pass=5 packages=yaml,dotenv,@future-agi/omega-core
+2026-12-22T14:10:21.297Z evidence pass=5 yaml@2.9.1 dotenv@18.0.10 @future-agi/omega-core@1.9.0
+2026-12-22T14:11:14.655Z inspector_done pass=5 provider=ollama chars=175
+2026-12-22T14:12:01.084Z reviewer_done pass=5 provider=ollama chars=300 verdict=_APPROVED  Reasoning: The inspector note
+2026-12-22T14:12:01.152Z checkpoint_saved pass=5 next_pass=6
+2026-12-22T14:12:01.152Z sleeping ms=1200000 until_next_pass
+2026-12-22T14:32:01.303Z pass_start pass=6 packages=@future-agi/omega-sdk,@future-agi/omega-memory,typescript
+2026-12-22T14:32:04.223Z evidence pass=6 @future-agi/omega-sdk@1.9.0 @future-agi/omega-memory@1.9.0 typescript@7.1.2
+2026-12-22T14:32:32.259Z inspector_done pass=6 provider=ollama chars=119
+2026-12-22T14:32:41.354Z reviewer_done pass=6 provider=ollama chars=9 verdict=_APPROVED
+2026-12-22T14:32:41.374Z checkpoint_saved pass=6 next_pass=7
+2026-12-22T14:32:41.375Z sleeping ms=1200000 until_next_pass
+2026-12-22T14:52:41.506Z pass_start pass=7 packages=eslint,prettier,vitest
+2026-12-22T14:52:43.691Z evidence pass=7 eslint@10.17.0 prettier@3.10.3 vitest@5.1.2
+2026-12-22T14:53:31.570Z inspector_done pass=7 provider=ollama chars=604
+2026-12-22T14:53:52.166Z reviewer_done pass=7 provider=ollama chars=305 verdict=_APPROVED  Reasoning: The inspector note
+2026-12-22T14:53:52.239Z checkpoint_saved pass=7 next_pass=8
+2026-12-22T14:53:52.239Z sleeping ms=1200000 until_next_pass
+2026-12-22T15:16:47.293Z provider_ready name=ollama model=qwen2.5:0.5b local=true
+2026-12-22T15:16:47.304Z crew_start pid=4560 resumed=true completed_passes=7 pass_interval_ms=1200000 total_ms=21900000
+2026-12-22T15:16:47.306Z pass_start pass=8 packages=tsx,zod,commander
+2026-12-22T15:16:50.625Z evidence pass=8 tsx@4.23.16 zod@4.6.7 commander@15.1.0
+2026-12-22T15:17:42.723Z inspector_done pass=8 provider=ollama chars=446
+2026-12-22T15:18:12.558Z reviewer_done pass=8 provider=ollama chars=354 verdict=_APPROVED  Reasoning: - The inspector no
+2026-12-22T15:18:12.635Z checkpoint_saved pass=8 next_pass=9
+2026-12-22T15:18:12.635Z sleeping ms=1200000 until_next_pass
+2026-12-22T15:38:12.849Z pass_start pass=9 packages=chalk,debug,semver
+2026-12-22T15:38:15.560Z evidence pass=9 chalk@6.0.1 debug@4.4.3 semver@7.8.6
+2026-12-22T15:38:47.370Z inspector_done pass=9 provider=ollama chars=528
+2026-12-22T15:39:54.348Z reviewer_done pass=9 provider=ollama chars=351 verdict=_APPROVED  Reasoning: The inspector note
+2026-12-22T15:39:54.428Z checkpoint_saved pass=9 next_pass=10
+2026-12-22T15:39:54.428Z sleeping ms=1200000 until_next_pass
+2026-12-22T15:59:54.568Z pass_start pass=10 packages=glob,minimatch,yaml
+2026-12-22T15:59:56.958Z evidence pass=10 glob@15.0.9 minimatch@11.0.21 yaml@2.9.1
+2026-12-22T16:00:20.561Z inspector_done pass=10 provider=ollama chars=76
+2026-12-22T16:00:30.255Z reviewer_done pass=10 provider=ollama chars=9 verdict=_APPROVED
+2026-12-22T16:00:30.264Z checkpoint_saved pass=10 next_pass=11
+2026-12-22T16:00:30.265Z sleeping ms=1200000 until_next_pass
+2026-12-22T16:20:30.433Z pass_start pass=11 packages=dotenv,@future-agi/omega-core,@future-agi/omega-sdk
+2026-12-22T16:20:33.311Z evidence pass=11 dotenv@18.0.10 @future-agi/omega-core@1.9.0 @future-agi/omega-sdk@1.9.0
+2026-12-22T16:20:54.349Z inspector_done pass=11 provider=ollama chars=181
+2026-12-22T16:21:44.336Z reviewer_done pass=11 provider=ollama chars=926 verdict=The provided evidence includes one funct
+2026-12-22T16:21:44.344Z checkpoint_saved pass=11 next_pass=12
+2026-12-22T16:21:44.344Z sleeping ms=1200000 until_next_pass
+2026-12-22T16:41:44.445Z pass_start pass=12 packages=@future-agi/omega-memory,typescript,eslint
+2026-12-22T16:41:46.886Z evidence pass=12 @future-agi/omega-memory@1.9.0 typescript@7.1.2 eslint@10.17.0
+2026-12-22T16:42:27.150Z inspector_done pass=12 provider=ollama chars=742
+2026-12-22T16:42:40.237Z reviewer_done pass=12 provider=ollama chars=171 verdict=_APPROVED  Reasoning: The tools provided
+2026-12-22T16:42:40.239Z checkpoint_saved pass=12 next_pass=13
+2026-12-22T16:42:40.239Z sleeping ms=1200000 until_next_pass
+2026-12-22T17:02:40.392Z pass_start pass=13 packages=prettier,vitest,tsx
+2026-12-22T17:02:42.807Z evidence pass=13 prettier@3.10.3 vitest@5.1.2 tsx@4.23.16
+2026-12-22T17:03:17.062Z inspector_done pass=13 provider=ollama chars=528
+2026-12-22T17:03:32.952Z reviewer_done pass=13 provider=ollama chars=338 verdict=_APPROVED  Reasoning: The raw evidence p
+2026-12-22T17:03:33.040Z checkpoint_saved pass=13 next_pass=14
+2026-12-22T17:03:33.041Z sleeping ms=1200000 until_next_pass
+2026-12-22T17:26:33.156Z provider_ready name=ollama model=qwen2.5:0.5b local=true
+2026-12-22T17:26:33.169Z crew_start pid=4892 resumed=true completed_passes=13 pass_interval_ms=1200000 total_ms=21900000
+2026-12-22T17:26:33.170Z pass_start pass=14 packages=zod,commander,chalk
+2026-12-22T17:26:36.921Z evidence pass=14 zod@4.6.7 commander@15.1.0 chalk@6.0.1
+2026-12-22T17:27:13.476Z inspector_done pass=14 provider=ollama chars=610
+2026-12-22T17:27:25.884Z reviewer_done pass=14 provider=ollama chars=333 verdict=_APPROVED  Reasoning: - Tool "get_packag
+2026-12-22T17:27:25.888Z checkpoint_saved pass=14 next_pass=15
+2026-12-22T17:27:25.888Z sleeping ms=1200000 until_next_pass
+2026-12-22T17:47:26.025Z pass_start pass=15 packages=debug,semver,glob
+2026-12-22T17:47:28.687Z evidence pass=15 debug@4.4.3 semver@7.8.6 glob@15.0.9
+2026-12-22T17:47:49.491Z inspector_done pass=15 provider=ollama chars=514
+2026-12-22T17:48:01.975Z reviewer_done pass=15 provider=ollama chars=397 verdict=Approved.  Reasoning: The inspector note
+2026-12-22T17:48:02.053Z checkpoint_saved pass=15 next_pass=16
+2026-12-22T17:48:02.054Z sleeping ms=1200000 until_next_pass
+2026-12-22T18:08:02.109Z pass_start pass=16 packages=minimatch,yaml,dotenv
+2026-12-22T18:08:04.137Z evidence pass=16 minimatch@11.0.21 yaml@2.9.1 dotenv@18.0.10
+2026-12-22T18:08:27.170Z inspector_done pass=16 provider=ollama chars=708
+2026-12-22T18:08:36.673Z reviewer_done pass=16 provider=ollama chars=209 verdict=The tools have a mismatched list of func
+2026-12-22T18:08:36.686Z checkpoint_saved pass=16 next_pass=17
+2026-12-22T18:08:36.686Z sleeping ms=1200000 until_next_pass
+2026-12-22T18:28:36.802Z pass_start pass=17 packages=@future-agi/omega-core,@future-agi/omega-sdk,@future-agi/omega-memory
+2026-12-22T18:28:39.280Z evidence pass=17 @future-agi/omega-core@1.9.0 @future-agi/omega-sdk@1.9.0 @future-agi/omega-memory@1.9.0
+2026-12-22T18:29:08.778Z inspector_done pass=17 provider=ollama chars=576
+2026-12-22T18:29:26.701Z reviewer_done pass=17 provider=ollama chars=448 verdict=_APPROVED  Reasoning: The given raw evid
+2026-12-22T18:29:26.762Z checkpoint_saved pass=17 next_pass=18
+2026-12-22T18:29:26.762Z sleeping ms=1200000 until_next_pass
+2026-12-22T18:49:26.908Z pass_start pass=18 packages=typescript,eslint,prettier
+2026-12-22T18:49:28.727Z evidence pass=18 typescript@7.1.2 eslint@10.17.0 prettier@3.10.3
+2026-12-22T18:49:55.091Z inspector_done pass=18 provider=ollama chars=661
+2026-12-22T18:50:08.389Z reviewer_done pass=18 provider=ollama chars=229 verdict=_APPROVED Reasoning: The provided raw ev
+2026-12-22T18:50:08.399Z checkpoint_saved pass=18 next_pass=19
+2026-12-22T18:50:08.399Z sleeping ms=865761 until_next_pass
+2026-12-22T19:04:34.331Z crew_complete passes=18 started=2026-12-22T12:59:34.160Z ended=2026-12-22T19:04:34.310Z
